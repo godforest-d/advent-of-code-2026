@@ -21,6 +21,10 @@ fn main() {
             timed("part 1", || day01::part1(&input).to_string());
             timed("part 2", || day01::part2(&input).to_string());
         }
+        2 => {
+            timed("part 1", || day02::part1(&input).to_string());
+            timed("part 2", || day02::part2(&input).to_string());
+        }
         _ => eprintln!("day {day} not implemented yet"),
     }
     println!("total   [{:.3?}]", t0.elapsed());
